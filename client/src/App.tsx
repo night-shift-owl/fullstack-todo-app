@@ -15,7 +15,7 @@ import ArchiveLayout from "./pages/ArchiveLayout";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.VITE_BASENAME || "/"}>
       <AuthProvider>
         <Routes>
           <Route path="/" element={<Navigate to="/my-todo" replace />} />
